@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 with open("CHANGELOG.md", "r") as f:
     lines = f.readlines()
 
